@@ -1,0 +1,145 @@
+{
+  "site": "VFS Global - UK Visa Services India",
+  "url": "https://visa.vfsglobal.com/ind/en/gbr",
+  "pages": [
+    {
+      "path": "/",
+      "title": "VFS Global India - UK Visa Services",
+      "description": "Apply for your UK visa from India with VFS Global. Book appointments, track applications, and find your nearest visa centre.",
+      "sections": [
+        "Hero Section - Welcome banner with CTAs",
+        "Service Cards - Apply, Book, Track, Find Centre",
+        "Visa Application Process - 7-step guide",
+        "Featured Centre - Coimbatore spotlight",
+        "Call to Action - Contact / Help section"
+      ]
+    },
+    {
+      "path": "/apply",
+      "title": "Apply for UK Visa",
+      "description": "Apply for your UK visa from India. Find the right visa type, check requirements, and start your application.",
+      "sections": [
+        "Visa Type Selector - 6 visa categories",
+        "Application Steps - 5-step guide",
+        "CTA - Book appointment / Contact"
+      ]
+    },
+    {
+      "path": "/book",
+      "title": "Book Appointment",
+      "description": "Book an appointment at your nearest VFS Global visa application centre in India.",
+      "sections": [
+        "Centre Selection - 6 cities",
+        "Date & Time Selection",
+        "Personal Details Form",
+        "Booking Confirmation"
+      ]
+    },
+    {
+      "path": "/track",
+      "title": "Track Application",
+      "description": "Track your UK visa application status with VFS Global. Enter your reference number and passport number.",
+      "sections": [
+        "Search Form - Reference + Passport",
+        "Status Timeline - 5-step progress",
+        "Application Details Summary"
+      ]
+    },
+    {
+      "path": "/contact",
+      "title": "Contact Us",
+      "description": "We are here to help. Reach out for any visa-related questions or feedback.",
+      "sections": [
+        "Contact Form - Name, Email, Phone, Subject, Message",
+        "Contact Information - Phone, Email, Address",
+        "Operating Hours"
+      ]
+    },
+    {
+      "path": "/centre/coimbatore",
+      "title": "Coimbatore Visa Application Centre - Attend a Centre",
+      "description": "VFS Global Coimbatore Visa Application Centre details. Find hours, address, payment methods, and services.",
+      "sections": [
+        "Centre Header - Status, Address",
+        "Tabs - Business Hours, Passport Collection, Services",
+        "Contact Information",
+        "Payment Methods",
+        "Accessibility Info",
+        "Help CTA"
+      ]
+    },
+    {
+      "path": "/admin",
+      "title": "Admin Dashboard",
+      "description": "VFS Global Admin Dashboard - Manage contact messages and enquiries.",
+      "sections": [
+        "Stats Cards - Total, New, Read, Replied",
+        "Contact Messages Table"
+      ]
+    },
+    {
+      "path": "/login",
+      "title": "Sign In / Sign Up",
+      "description": "Sign in to your VFS Global account to manage your visa applications and appointments.",
+      "sections": [
+        "Login Form - Email, Password",
+        "Sign Up Form - Name, Email, Password",
+        "Success States"
+      ]
+    }
+  ],
+  "designSystem": {
+    "colors": {
+      "primary": "#15224B",
+      "secondary": "#2D5BFF",
+      "accent": "#F26B21",
+      "background": "#F5F6F8",
+      "text": "#1A1A2E",
+      "textSecondary": "#6B7280",
+      "success": "#2E7D32",
+      "error": "#DC2626",
+      "white": "#FFFFFF"
+    },
+    "typography": {
+      "fontFamily": "Inter, system-ui, sans-serif",
+      "headingStyles": {
+        "xl": "3xl-5xl bold",
+        "lg": "2xl-3xl bold",
+        "md": "xl-2xl semibold",
+        "sm": "lg semibold"
+      },
+      "body": "16px regular, 1.5-1.6 line-height"
+    },
+    "animations": [
+      "Fade in on scroll (Framer Motion)",
+      "Card hover lift + shadow",
+      "Button scale on click",
+      "Tab content transition",
+      "Mobile menu slide-in",
+      "Progress step animation",
+      "Form submission state transitions"
+    ],
+    "responsive": {
+      "breakpoints": ["576px", "768px", "992px", "1200px"],
+      "mobile": "Single column, hamburger nav, full-width inputs",
+      "desktop": "Multi-column grid, horizontal nav, max-width containers"
+    }
+  },
+  "navigation": {
+    "header": [
+      "Home",
+      "Apply",
+      "Book Appointment",
+      "Track",
+      "Attend a Centre",
+      "Contact"
+    ],
+    "footer": [
+      "Services",
+      "Information",
+      "Connect With Us",
+      "Helpline"
+    ],
+    "languages": ["English", "Hindi", "Tamil", "Telugu"]
+  }
+}
